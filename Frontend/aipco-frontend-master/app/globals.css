@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+/* Color reference (IDE preview) */
+:root {
+  --ref-celtic: #364C84;
+  --ref-celtic-light: #4a6399;
+  --ref-celtic-dark: #263660;
+  --ref-tea: #C8D69B;
+  --ref-tea-light: #e8eed2;
+  --ref-tea-dark: #a8b87a;
+  --ref-vanilla: #F6E6A5;
+  --ref-vanilla-light: #fdf8e2;
+  --ref-vanilla-dark: #e8d47a;
+  --ref-ivory: #f9faf0;
+  --ref-drab: #343B1B;
+  --ref-drab-light: #4a5328;
+  --ref-drab-muted: #6b7548;
+}
+
+@theme {
+  --color-celtic: #364C84;
+  --color-celtic-light: #4a6399;
+  --color-celtic-dark: #263660;
+  --color-tea: #C8D69B;
+  --color-tea-light: #e8eed2;
+  --color-tea-dark: #a8b87a;
+  --color-vanilla: #F6E6A5;
+  --color-vanilla-light: #fdf8e2;
+  --color-vanilla-dark: #e8d47a;
+  --color-ivory: #f9faf0;
+  --color-drab: #343B1B;
+  --color-drab-light: #4a5328;
+  --color-drab-muted: #6b7548;
+}
